@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Web Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <h1>🌟 My Web Project 🌟</h1>
+    <nav>
+      <a href="#contact">Contact Form</a>
+      <a href="#layout">Responsive Layout</a>
+      <a href="#todo">To-Do List</a>
+    </nav>
+  </header>
+
+  <!-- Contact Form Section -->
+  <section id="contact">
+    <h2>📩 Contact Us</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Write your message..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Responsive Layout Section -->
+  <section id="layout">
+    <h2>📐 Responsive Layout</h2>
+    <main class="grid-layout">
+      <div class="content">Content Area 1</div>
+      <div class="content">Content Area 2</div>
+      <div class="content">Content Area 3</div>
+    </main>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section id="todo">
+    <h2>📝 To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a new task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Web Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
