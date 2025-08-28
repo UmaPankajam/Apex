@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Web Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <h1>🌟 My Web Project 🌟</h1>
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#layout">Layout</a>
+      <a href="#todo">To-Do</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#carousel">Carousel</a>
+      <a href="#api">API Data</a>
+    </nav>
+  </header>
+
+  <!-- Contact Form Section -->
+  <section id="contact">
+    <h2>📩 Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name">
+      <input type="email" id="email" placeholder="Email">
+      <textarea id="message" placeholder="Message"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Responsive Layout Section -->
+  <section id="layout">
+    <h2>📐 Responsive Layout</h2>
+    <main class="grid-layout">
+      <div class="content">Content 1</div>
+      <div class="content">Content 2</div>
+      <div class="content">Content 3</div>
+    </main>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section id="todo">
+    <h2>📝 To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz">
+    <h2>🎯 Quiz</h2>
+    <div id="quizContainer"></div>
+    <button onclick="submitQuiz()">Submit Quiz</button>
+    <p id="quizResult"></p>
+  </section>
+
+  <!-- Image Carousel Section -->
+  <section id="carousel">
+    <h2>🖼️ Image Carousel</h2>
+    <div class="carousel">
+      <button onclick="prevImage()">⏮️</button>
+      <img id="carouselImage" src="https://via.placeholder.com/400x200?text=Image+1" alt="Carousel">
+      <button onclick="nextImage()">⏭️</button>
+    </div>
+  </section>
+
+  <!-- API Data Section -->
+  <section id="api">
+    <h2>🌍 API Data (Random Joke)</h2>
+    <button onclick="fetchJoke()">Get Joke</button>
+    <p id="joke"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Web Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
